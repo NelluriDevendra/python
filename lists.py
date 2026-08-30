@@ -1,0 +1,9 @@
+list=["dev","23","suri",15]
+print(list[0])
+print(list[2])
+print(len(list))
+print(type(list[2]))
+list.append("Hyderabad")
+print(list)
+list.insert(0,"SMHS")
+print(list)
